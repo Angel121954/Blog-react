@@ -8,24 +8,25 @@ import Footer from "../components/layouts/Footer";
 
 const Rutas = () => {
   return (
-    <>
-      <BrowserRouter>
+    <BrowserRouter>
+      <div className="min-h-screen flex flex-col bg-gray-100">
         <Header />
         <Nav />
-        {/* Contenido del sitio */}
-        <section className="flex flex-row flex-wrap h-lvh p-2">
-          <article className="flex flex-wrap flex-col basis-3/4">
+
+        <main className="flex flex-row flex-1 gap-4 p-4 max-w-6xl mx-auto w-full">
+          <article className="flex-1 min-w-0">
             <Routes>
-              <Route path="/" element={<Articulos />}></Route>
-              <Route path="/articulos" element={<Articulos />}></Route>
-              <Route path="/creararticulo" element={<CrearArticulo />}></Route>
+              <Route path="/" element={<Articulos />} />
+              <Route path="/articulos" element={<Articulos />} />
+              <Route path="/creararticulo" element={<CrearArticulo />} />
             </Routes>
           </article>
           <Sidebar />
-        </section>
-        <Footer/>
-      </BrowserRouter>
-    </>
+        </main>
+
+        <Footer />
+      </div>
+    </BrowserRouter>
   );
 };
 

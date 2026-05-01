@@ -1,5 +1,7 @@
+import FormularioBase from "./FormularioBase";
+
 const CrearArticulo = () => {
-    return <h1>Crear Articulo</h1>;
-}
- 
+  return <FormularioBase />;
+};
+
 export default CrearArticulo;
